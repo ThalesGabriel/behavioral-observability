@@ -1,0 +1,5 @@
+baseline:
+  min-samples-to-classify: 3
+  degradation:
+    count-samples: 5
+    duration: 15

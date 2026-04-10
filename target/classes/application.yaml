@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: demo
+
+baseline:
+  min-samples-to-classify: 30
+  degradation:
+    count-samples: 5
+    duration: 15
